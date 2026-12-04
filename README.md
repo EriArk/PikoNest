@@ -25,6 +25,8 @@ Browse cartridges, keep favorites and return to your shelf after a game. Playing
 does not require a Workshop project or a tutorial. Third-party Android launchers
 can hand games to PikoNest through its external launch interface.
 
+Set up direct cartridge launch in ES-DE, Daijishō, Pegasus, Beacon or Retroid Launcher using the [frontend profiles and compatibility table](docs/launchers/README.md).
+
 Open **Splore**, discover a game, then find its downloaded cartridge on Play.
 Available titles, cover art, favorites and recent launches stay connected to the
 persistent runtime cache. Download → shelf → favorite → offline launch was checked

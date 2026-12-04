@@ -1,6 +1,11 @@
 # AGENTS.md — PikoNest contributor instructions
 
-Current owner authorization and result (2026-11-11): the owner made the Retroid
+Current device instruction (2026-12-04): leave the Retroid to the other process
+until the owner frees it again. Issue 20 external frontend preparation is local
+in lab 0.0.97. Use docs/launchers/CHECKS.md for the tested build identities and
+the remaining ARM64 frontend acceptance. No new publication decision was made.
+
+Previous owner authorization and result (2026-11-11): the owner made the Retroid
 available and explicitly instructed to finish and release the next beta. This
 supersedes earlier device pauses and authorizes `v0.1.0-beta.2`, not future releases.
 Beta 2 (lab 0.0.96) adds walls, switch passages and contact-driven pressure plates.

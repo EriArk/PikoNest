@@ -1,5 +1,7 @@
 # Android APK, device variety and external launch
 
+For the current explicit external entry, download the [frontend profiles](launchers/README.md) and consult the [lab 0.0.97 checks](launchers/CHECKS.md).
+
 2026-10-03. Owner-confirmed product requirements; implementation status below.
 
 ## Current delivery target

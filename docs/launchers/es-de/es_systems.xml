@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<systemList>
+  <system>
+    <name>pico8</name>
+    <fullname>PICO-8</fullname>
+    <path>%ROMPATH%/pico8</path>
+    <extension>.p8 .P8 .p8.png .P8.PNG .png .PNG</extension>
+    <command label="PikoNest">%EMULATOR_PIKONEST% %ACTION%=android.intent.action.VIEW %DATA%=%ROMPROVIDER%</command>
+    <platform>pico8</platform>
+    <theme>pico8</theme>
+  </system>
+</systemList>

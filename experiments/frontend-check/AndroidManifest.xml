@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="art.pikonest.frontendcheck">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="30"/>
+  <application android:label="PikoNest test caller" android:allowBackup="false">
+    <activity android:name=".Sender" android:exported="true"/>
+    <provider android:name=".Games" android:authorities="art.pikonest.frontendcheck.games" android:exported="false" android:grantUriPermissions="true"/>
+  </application>
+</manifest>

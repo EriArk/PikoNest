@@ -351,6 +351,8 @@ active storage and cannot satisfy the four-folder criterion.
 
 ## ACC-07 — повседневная игра и внешние лаунчеры
 
+На 4 декабря 2026 г. лабораторная версия 0.0.97 готова к проверке по [матрице issue №20](launchers/CHECKS.md). Проверки через реальные Android-лаунчеры отложены по просьбе владельца.
+
 Этап M5; L01–L03, R03/R05/R08.
 
 - [ ] Несколько корней/подпапок, text/PNG, covers, recent/favorites, rename/move;

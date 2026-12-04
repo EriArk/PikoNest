@@ -1,6 +1,8 @@
 # PikoNest — project status
 
-Updated **11 November 2026**. Plain-language material for posts and the website.
+**4 December 2026 update.** Local development build 0.0.97 adds a direct route from a frontend game into runtime setup and back to the selected cartridge. The [launcher guide](docs/launchers/README.md) includes five profiles. The [test record](docs/launchers/CHECKS.md) tracks emulator results and the remaining real-launcher checks. The public download is beta 2.
+
+Beta-2 release snapshot, **11 November 2026**. Plain-language material for posts and the website.
 Historical batches are in [CHANGELOG.md](CHANGELOG.md).
 
 ## At a glance

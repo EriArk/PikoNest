@@ -1,0 +1,30 @@
+{
+  "databaseVersion": 14,
+  "revisionNumber": 1,
+  "platform": {
+    "name": "PICO-8 (PikoNest)",
+    "uniqueId": "pikonest.pico8",
+    "shortname": "pico8",
+    "description": "Play local PICO-8 cartridges in PikoNest",
+    "acceptedFilenameRegex": "(?i)^.+\\.p8(?:\\.png)?$",
+    "scraperSourceList": [],
+    "boxArtAspectRatioId": 0,
+    "useCustomBoxArtAspectRatio": false,
+    "customBoxArtAspectRatio": null,
+    "screenAspectRatioId": 0,
+    "useCustomScreenAspectRatio": false,
+    "customScreenAspectRatio": null,
+    "retroAchievementsConsoleIdList": [],
+    "extra": ""
+  },
+  "playerList": [{
+    "name": "PikoNest",
+    "uniqueId": "pikonest.external",
+    "description": "Official PICO-8 through the integrated Android runtime",
+    "acceptedFilenameRegex": "(?i)^.+\\.p8(?:\\.png)?$",
+    "amStartArguments": "-n art.pikoos.runtimelab/art.pikoos.runtimelab.LaunchActivity\n-a android.intent.action.VIEW\n-d {file.uri}\n--grant-read-uri-permission",
+    "killPackageProcesses": false,
+    "killPackageProcessesWarning": true,
+    "extra": ""
+  }]
+}

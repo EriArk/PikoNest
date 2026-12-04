@@ -17,10 +17,15 @@ public final class RuntimeSetupActivity extends Activity {
     private final RuntimeArchiveJob.Listener listener=next->{
         if(isDestroyed()||isFinishing()||next!=job)return;
         if(!next.done){state.begin(next.phase);}
-        else if(next.cancelled)state.cancelled();
+        else if(next.cancelled){state.cancelled();if(externalSetup()){finish();return;}}
         else if(next.result!=null){
             state.complete(next.result.name,next.result.bytes,null);state.prepared=RuntimeInstallation.matchesSaved(this);
             if(!next.recheck&&!next.followup&&resumed&&state.arm64){next.followup=true;prepareArchive();return;}
+            if(next.prepare && state.prepared && resumed && externalSetup()){
+                setExternalResult(RESULT_OK);
+                finish();
+                return;
+            }
             if(next.prepare&&state.prepared)state.notice="Prepared inside PikoNest / test when you are ready";
             if(next.probe&&!next.dispatched&&resumed)launchPrepared();
         }
@@ -33,6 +38,7 @@ public final class RuntimeSetupActivity extends Activity {
     };
     @Override public void onCreate(Bundle saved){
         super.onCreate(saved);if(BackupRecovery.guard(this))return;
+        if(externalSetup())setExternalResult(RESULT_CANCELED);
         state=new RuntimeSetup(new RuntimeSetup.Port(){
             public void pick(){
                 try{
@@ -66,6 +72,10 @@ public final class RuntimeSetupActivity extends Activity {
             else if(archive!=null&&state.arm64)prepareArchive();
         }catch(Exception e){state.problem="Cannot read the saved archive record. Choose your ZIP again.";}
     }
+    private boolean externalSetup(){return getIntent().hasExtra("continueExternalGame");}
+    private void setExternalResult(int result){
+        setResult(result,new Intent().putExtra("ticket",getIntent().getStringExtra("continueExternalGame")));
+    }
     private void attach(RuntimeArchiveJob next){if(job!=null)job.detach(listener);job=next;job.attach(listener);}
     private void prepareArchive(){
         if(BackupActivity.inProgress()){state.problem="Finish backup or restore before preparing PICO-8.";view.invalidate();return;}
@@ -97,7 +107,7 @@ public final class RuntimeSetupActivity extends Activity {
     }
     @Override protected void onActivityResult(int request,int result,Intent data){
         super.onActivityResult(request,result,data);if(request!=PICK)return;
-        if(result!=RESULT_OK||data==null||data.getData()==null){state.cancelled();view.invalidate();return;}
+        if(result!=RESULT_OK||data==null||data.getData()==null){if(externalSetup()){finish();return;}state.cancelled();view.invalidate();return;}
         attach(RuntimeArchiveJob.start(this,data.getData(),"PICO-8.zip"));
     }
     private void immersive(){

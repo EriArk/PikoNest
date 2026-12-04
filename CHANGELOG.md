@@ -1,5 +1,9 @@
 # PikoNest — changelog
 
+## 2026-12-04 — External launcher setup and return (local development 0.0.97)
+
+A selected cartridge can wait while the player prepares the official runtime. Cancelling setup returns to the caller. The external entry accepts granted game documents, checks legacy paths against the Games folder, and finishes its task on exit. Added setup profiles for ES-DE, Daijishō, Pegasus, Beacon and Retroid Launcher. [Validation and outstanding device cases](docs/launchers/CHECKS.md).
+
 ## 2026-11-11 — Owner confirms Retroid buttons and sound
 
 - After beta-2 publication, the owner confirmed that physical buttons and audible

@@ -1,0 +1,7 @@
+collection: PICO-8 (PikoNest)
+extensions: p8, png
+launch: am start --user 0
+  -a android.intent.action.VIEW
+  -n art.pikoos.runtimelab/art.pikoos.runtimelab.LaunchActivity
+  -d "{file.uri}"
+  --grant-read-uri-permission

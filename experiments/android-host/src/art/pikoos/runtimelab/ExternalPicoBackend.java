@@ -129,6 +129,12 @@ public final class ExternalPicoBackend implements PicoRuntimeBackend {
     @Override public void launch(art.pikoos.lab.core.RuntimeFileSet files)throws Exception{
         dispatch(files.transport(),"run.pikoset",CartProvider.FILES,"application/octet-stream",true);
     }
+    void launchPrepared(art.pikoos.lab.core.PendingFrontendGame game) throws Exception {
+        if (game.kind == art.pikoos.lab.core.PendingFrontendGame.Kind.FILE_SET)
+            dispatch(game.bytes,"run.pikoset",CartProvider.FILES,"application/octet-stream",true);
+        else launch(game.bytes, game.kind == art.pikoos.lab.core.PendingFrontendGame.Kind.PNG
+                ? CartridgeFormat.P8_PNG : CartridgeFormat.P8);
+    }
     @Override public void launchSplore()throws Exception{
         if(!RuntimeInstallation.integrated(activity))throw new Exception("Splore needs the integrated PikoNest runtime. Open runtime setup.");
         dispatch(null,null,null,null,false);
