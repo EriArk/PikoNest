@@ -1,6 +1,6 @@
 # PikoNest — задачи полного цикла
 
-**4 December 2026, L03 / R03 / R08 partial.** External setup continuation and five frontend profiles are prepared in lab 0.0.97. Retroid runs are paused by the owner. [ACC-07 evidence and next checks](launchers/CHECKS.md).
+**4 December 2026, beta 3.** L03 / ACC-07 remain partial. Beacon and Retroid Launcher opened and returned from the selected game on the signed integrated APK. Setup interruption and additional frontends remain open. [Device evidence](release/beta3/README.md).
 
 **2026-11-11 — N02 / G04 / UX08 partial, beta 2 (lab 0.0.96):** contact-driven
 plates now control wall passages, state animation, press audio and the all-on goal.

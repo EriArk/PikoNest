@@ -1,6 +1,6 @@
 # PikoNest — project status
 
-**4 December 2026 update.** Local development build 0.0.97 adds a direct route from a frontend game into runtime setup and back to the selected cartridge. The [launcher guide](docs/launchers/README.md) includes five profiles. The [test record](docs/launchers/CHECKS.md) tracks emulator results and the remaining real-launcher checks. The public download is beta 2.
+**4 December 2026.** Beta 3 (0.1.0-beta.3, lab 0.0.97) opens games directly from Beacon and Retroid Launcher. Both ran Little-Lights in official PICO-8 on Retroid Pocket Classic and returned to the selected game. The in-place update preserved all 59 project files and five library files. [Download](https://github.com/EriArk/PikoNest/releases/tag/v0.1.0-beta.3) · [Device record and screenshots](docs/release/beta3/README.md).
 
 Beta-2 release snapshot, **11 November 2026**. Plain-language material for posts and the website.
 Historical batches are in [CHANGELOG.md](CHANGELOG.md).

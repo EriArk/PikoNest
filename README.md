@@ -7,9 +7,8 @@ PikoNest brings **Play, Workshop and runtime setup into one APK**, built around
 handheld controls and the PICO-8 palette. You supply your purchased official
 PICO-8 runtime; it is never bundled with the app.
 
-**[Download early beta 2 — 0.1.0-beta.2](https://github.com/EriArk/PikoNest/releases/tag/v0.1.0-beta.2).**
-One APK, checked on Retroid Pocket Classic. More ambitious gameplay can still
-require Lua. [Tested scope and limits](docs/release/beta2/DEVICE_ACCEPTANCE.md).
+**[Download early beta 3 — 0.1.0-beta.3](https://github.com/EriArk/PikoNest/releases/tag/v0.1.0-beta.3).**
+Open cartridges directly from Beacon or Retroid Launcher and return to the selected game on exit. [Retroid checks and limits](docs/release/beta3/README.md).
 
 **New in beta 2:** paint walls, link passages to switches or pressure plates,
 and create a small win/restart game from Blank without editing Lua.

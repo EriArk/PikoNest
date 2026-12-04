@@ -1,5 +1,7 @@
 # External frontend checks, 4 December 2026
 
+**Later on 4 December:** the owner freed the handheld. [Beta 3 device results](../release/beta3/README.md) cover the exact public APK, two real frontends and preservation. The emulator record below identifies the earlier builds.
+
 [Issue 20](https://github.com/EriArk/PikoNest/issues/20) builds on the existing external Android entry. L03 and ACC-07 remain partial. The owner reserved the Retroid for another process. Before that instruction, a read-only inventory identified the installed beta 2 (code 96). All installations and app interactions in this batch used an isolated emulator.
 
 ## Local build

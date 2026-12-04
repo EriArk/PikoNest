@@ -1,6 +1,6 @@
 # Состояние PikoNest
 
-**4 December 2026, lab 0.0.97.** External play can preserve a validated text, PNG or companion snapshot through runtime preparation. Android task history controls return to the frontend. [Issue 20 evidence and pending acceptance](launchers/CHECKS.md).
+**4 December 2026, beta 3.** L03 / ACC-07 remain partial. Beacon and Retroid Launcher opened and returned from the selected game on the signed integrated APK. Setup interruption and additional frontends remain open. [Device evidence](release/beta3/README.md).
 
 **2026-11-11 — Beta 2, lab 0.0.96:** pressure plates derive On/Off from overlap
 with a selected element, drive passage links and state animation/goal, and trigger

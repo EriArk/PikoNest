@@ -1,9 +1,6 @@
 # AGENTS.md — PikoNest contributor instructions
 
-Current device instruction (2026-12-04): leave the Retroid to the other process
-until the owner frees it again. Issue 20 external frontend preparation is local
-in lab 0.0.97. Use docs/launchers/CHECKS.md for the tested build identities and
-the remaining ARM64 frontend acceptance. No new publication decision was made.
+Current owner instruction (2026-12-04): the owner freed the Retroid for device checks and approved publishing this update and refreshing the website. Beta 3 (lab 0.0.97) passed direct text and PNG gameplay and return on Retroid Launcher and Beacon. See docs/release/beta3/README.md for exact scope. Issue 20 has remaining frontend and setup coverage. Future releases need separate approval.
 
 Previous owner authorization and result (2026-11-11): the owner made the Retroid
 available and explicitly instructed to finish and release the next beta. This

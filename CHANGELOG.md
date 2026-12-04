@@ -1,5 +1,9 @@
 # PikoNest — changelog
 
+## 4 December 2026 — public beta 3
+
+Beta 3 (0.1.0-beta.3, lab 0.0.97) opens games directly from Beacon and Retroid Launcher. Both ran Little-Lights in official PICO-8 on Retroid Pocket Classic and returned to the selected game. The in-place update preserved all 59 project files and five library files. Three other launcher profiles and interrupted first-time setup still need device checks. [Release record](docs/release/beta3/README.md).
+
 ## 2026-12-04 — External launcher setup and return (local development 0.0.97)
 
 A selected cartridge can wait while the player prepares the official runtime. Cancelling setup returns to the caller. The external entry accepts granted game documents, checks legacy paths against the Games folder, and finishes its task on exit. Added setup profiles for ES-DE, Daijishō, Pegasus, Beacon and Retroid Launcher. [Validation and outstanding device cases](docs/launchers/CHECKS.md).
